@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Larisse &amp; Matheus · Aprovação do álbum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+<style>
+:root{--fundo:#f4f3f1;--topo:#fff;--texto:#4a4d55;--fraco:#8a8d95;--barra:#2b2d38;--ouro:#9c8a66;--azul:#3aa6dd}
+body.escuro{--fundo:#121214;--topo:#18181b;--texto:#e6e3dd;--fraco:#8d8a85;--barra:#0c0c0e}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:"Nunito Sans",system-ui,sans-serif;background:var(--fundo);color:var(--texto);display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+button:focus-visible,textarea:focus-visible{outline:2px solid var(--azul);outline-offset:2px}
+header{background:var(--topo);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:8px 14px;gap:8px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.marca{justify-self:start;background:#1c1b19;color:var(--ouro);text-align:center;padding:6px 12px;font-family:"Cormorant Garamond",serif;font-weight:600;letter-spacing:.14em;font-size:15px;line-height:1.05}
+.marca small{display:block;font-size:7px;letter-spacing:.3em;color:#cfc8ba;font-family:"Nunito Sans",sans-serif}
+header h1{font:500 clamp(17px,2.6vw,26px) "Cormorant Garamond",serif}
+.ferr{display:flex;justify-content:flex-end;gap:2px}
+.ic{width:38px;height:38px;border-radius:50%;display:grid;place-items:center}
+.ic:hover{background:rgba(128,128,128,.15)}
+.ic svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8}
+#rotulo{text-align:center;padding:8px 0 2px;color:var(--azul);font-size:13px;font-weight:600}
+main{flex:1;min-height:0;position:relative;display:flex;align-items:center;justify-content:center;padding:4px 56px}
+#palco{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+#caixa{position:relative;transition:transform .5s}
+#livro{width:100%;height:100%}
+.pg{background:#e9e4da;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.08)}
+.foto{position:absolute;inset:0;background:no-repeat;background-size:200% 100%}
+.pg.e .foto{background-position:left center}
+.pg.d .foto{background-position:right center}
+.pg.e::after,.pg.d::after{content:"";position:absolute;top:0;bottom:0;width:7%;pointer-events:none}
+.pg.e::after{right:0;background:linear-gradient(to left,rgba(0,0,0,.14),transparent)}
+.pg.d::after{left:0;background:linear-gradient(to right,rgba(0,0,0,.14),transparent)}
+.seta{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:var(--topo);box-shadow:0 2px 8px rgba(0,0,0,.18);font-size:22px;z-index:20}
+.seta[disabled]{opacity:.25;cursor:default}
+#ant{left:8px}#prox{right:8px}
+#pinos{position:absolute;inset:0;pointer-events:none;z-index:10}
+#pinos.marcando{pointer-events:auto;cursor:crosshair;outline:2px dashed var(--azul)}
+.pino{position:absolute;width:26px;height:26px;margin:-13px;border-radius:50%;background:var(--azul);color:#fff;border:2px solid #fff;font-size:12px;font-weight:700;display:grid;place-items:center;pointer-events:auto;box-shadow:0 1px 5px rgba(0,0,0,.35)}
+#grade-btn{align-self:center;margin:2px}
+footer{background:var(--barra);color:#e8e8ec;display:flex;align-items:center;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));font-size:13px;font-weight:600;text-transform:uppercase}
+footer .esp{flex:1}
+.bt{padding:10px 14px;border-radius:4px;background:rgba(255,255,255,.09);text-transform:uppercase;font-size:12.5px;font-weight:700}
+.bt.p{background:var(--azul);color:#fff}
+.bt.ativo{background:#fff;color:#2b2d38}
+dialog{border:0;border-radius:10px;padding:0;width:min(560px,94vw);max-height:88dvh;margin:auto;background:var(--topo);color:var(--texto)}
+dialog::backdrop{background:rgba(10,10,12,.55)}
+.cab{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;border-bottom:1px solid rgba(128,128,128,.2);font-weight:700;position:sticky;top:0;background:var(--topo)}
+.corpo{padding:16px 18px;display:flex;flex-direction:column;gap:12px}
+textarea{width:100%;min-height:90px;padding:10px;border:1px solid #c8c8cf;border-radius:6px;font:inherit;background:var(--fundo);color:var(--texto)}
+.linha{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.linha .bt{background:rgba(128,128,128,.18)}.linha .bt.p{background:var(--azul)}
+.obs{display:flex;gap:10px;align-items:flex-start;border-bottom:1px solid rgba(128,128,128,.18);padding-bottom:10px}
+.obs p{flex:1;white-space:pre-wrap;overflow-wrap:anywhere}
+.obs b{display:block;font-size:12px;color:var(--azul);cursor:pointer}
+.miniaturas{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;padding:16px}
+.miniaturas button{font-size:12px;color:var(--fraco)}
+.miniaturas img{width:100%;aspect-ratio:2400/1220;object-fit:cover;display:block;border:1px solid rgba(128,128,128,.25)}
+#grade{width:min(980px,95vw)}
+#zoom{width:100vw;height:100dvh;max-width:100vw;max-height:100dvh;background:#0d0d0f;border-radius:0}
+#zoom .area{width:100%;height:100%;overflow:auto;display:flex;cursor:zoom-out;touch-action:pan-x pan-y pinch-zoom}
+#zoom img{margin:auto;width:max(100%,1600px);max-width:2400px;flex:none;height:auto}
+#zoom .fechar{position:fixed;top:12px;right:14px;background:#fff;color:#222;z-index:2}
+#aviso{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);background:#111;color:#fff;padding:9px 16px;border-radius:20px;font-size:13px;z-index:50;display:none;text-align:center}
+@media (max-width:760px){
+  main{padding:4px 6px}
+  .seta{top:auto;bottom:0;transform:none}
+  .marca{font-size:11px;padding:4px 7px}.marca small{display:none}
+  .ic{width:32px;height:32px}
+  footer{gap:5px;padding-left:6px;padding-right:6px}
+  footer .cont,footer .esp:first-of-type{display:none}
+  .bt{padding:10px 7px;font-size:10px}
+  footer .bt:not(.p){white-space:nowrap}
+}
+@media (prefers-reduced-motion:reduce){#caixa{transition:none}}
+.pg.capa-dura .foto,.pg.contra .foto{background-size:cover;background-position:center}
+.capa-dura,.previa{container-type:inline-size}
+.gravacao{position:absolute;left:4%;right:4%;top:47%;transform:translateY(-50%);text-align:center;white-space:nowrap;font:600 4.1cqw "Cormorant Garamond",serif;letter-spacing:.08em;pointer-events:none;text-shadow:0 1px 0 rgba(255,255,255,.18),0 -1px 1px rgba(0,0,0,.3)}
+.sombra{position:absolute;inset:0;pointer-events:none;background:linear-gradient(to right,rgba(0,0,0,.28),rgba(255,255,255,.1) 4%,transparent 8%)}
+#capas{width:min(920px,95vw)}
+.escolha{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:18px;padding:16px 18px}
+.lado{display:flex;flex-direction:column;gap:10px;position:sticky;top:62px;align-self:start}
+.previa{position:relative;aspect-ratio:1200/1220;background:#ddd center/cover;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.modelo-foto{width:100%;max-height:170px;object-fit:contain;background:#fff;border-radius:6px}
+.opcoes{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}
+.opcoes button{padding:7px 12px;border-radius:20px;border:1px solid rgba(128,128,128,.4);font-size:13px}
+.opcoes button[aria-pressed=true]{background:var(--azul);border-color:var(--azul);color:#fff}
+.cores{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:8px}
+.cores button{font-size:11px;color:var(--fraco)}
+.cores img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:6px;border:3px solid transparent}
+.cores button[aria-pressed=true]{color:var(--texto);font-weight:700}
+.cores button[aria-pressed=true] img{border-color:var(--azul)}
+.rot{font-size:12px;font-weight:700;text-transform:uppercase;color:var(--fraco)}
+@media (max-width:640px){.escolha{grid-template-columns:1fr}.lado{position:static}.previa{max-width:240px;width:100%;align-self:center}.modelo-foto{max-height:130px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="marca">MISAEL<br>GONÇALVES<small>FOTOGRAFIA DE CASAMENTO</small></div>
+  <h1>Larisse &amp; Matheus</h1>
+  <div class="ferr">
+    <button class="ic" id="b-zoom" title="Ampliar lâmina" aria-label="Ampliar lâmina"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M8 11h6M11 8v6"/></svg></button>
+    <button class="ic" id="b-tema" title="Fundo claro / escuro" aria-label="Fundo claro ou escuro"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" style="fill:currentColor"/></svg></button>
+    <button class="ic" id="b-tela" title="Tela cheia" aria-label="Tela cheia"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+    <button class="ic" id="b-ajuda" title="Como usar" aria-label="Como usar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17v.5"/></svg></button>
+  </div>
+</header>
+
+<div id="rotulo" aria-live="polite">Capa</div>
+<main>
+  <button class="seta" id="ant" aria-label="Anterior">‹</button>
+  <div id="palco"><div id="caixa"><div id="livro"></div><div id="pinos"></div></div></div>
+  <button class="seta" id="prox" aria-label="Próxima">›</button>
+</main>
+<button class="ic" id="grade-btn" title="Ver todas as lâminas" aria-label="Ver todas as lâminas"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg></button>
+
+<footer>
+  <button class="bt" id="b-capa">Capa</button>
+  <button class="bt" id="b-lista">Observações (<span id="qtd">0</span>)</button>
+  <button class="bt" id="b-marcar">+ Observar</button>
+  <span class="esp"></span>
+  <span class="cont" id="cont"></span>
+  <span class="esp"></span>
+  <button class="bt p" id="b-enviar">Aprovar</button>
+</footer>
+
+<dialog id="nova"><div class="cab"><span id="nova-tit">Observação</span></div>
+  <div class="corpo"><textarea id="texto" placeholder="Ex.: trocar esta foto, clarear, tirar da lâmina…"></textarea>
+  <div class="linha"><button class="bt" data-fechar>Cancelar</button><button class="bt p" id="salvar">Salvar</button></div></div></dialog>
+
+<dialog id="lista"><div class="cab"><span>Observações</span><button data-fechar>Fechar</button></div><div class="corpo" id="itens"></div></dialog>
+
+<dialog id="envio"><div class="cab"><span id="envio-tit"></span><button data-fechar>Fechar</button></div>
+  <div class="corpo"><p id="envio-txt"></p><textarea id="mensagem" readonly></textarea>
+  <div class="linha"><button class="bt" id="copiar">Copiar</button><button class="bt p" id="zap">Enviar pelo WhatsApp</button></div></div></dialog>
+
+<dialog id="ajuda"><div class="cab"><span>Como avaliar o álbum</span><button data-fechar>Fechar</button></div>
+  <div class="corpo">
+    <p>1. Vire as páginas puxando o canto, tocando nas setas ou usando as setas do teclado.</p>
+    <p>2. Para pedir uma mudança, toque em <b>+ Observar</b> e depois na foto.</p>
+    <p>3. Use a lupa (ou dois cliques) para ver os detalhes.</p>
+    <p>4. No final, envie o pedido de alterações ou a aprovação pelo WhatsApp.</p>
+    <p>As observações ficam salvas só neste aparelho até você enviar.</p>
+  </div></dialog>
+
+<dialog id="grade"><div class="cab"><span>Todas as lâminas</span><button data-fechar>Fechar</button></div><div class="miniaturas" id="minis"></div></dialog>
+
+<dialog id="capas"><div class="cab"><span>Escolha a capa do álbum</span><button data-fechar>Pronto</button></div>
+  <div class="escolha">
+    <div class="lado">
+      <div class="previa" id="previa"><div class="sombra"></div><div class="gravacao">LARISSE E MATHEUS</div></div>
+      <b id="resumo"></b>
+      <img class="modelo-foto" id="modelo-foto" alt="Foto do modelo escolhido">
+      <small>Simulação. A cor e a textura reais podem variar um pouco em relação à tela.</small>
+    </div>
+    <div>
+      <div class="rot">Modelo</div><div class="opcoes" id="op-modelo"></div>
+      <div class="rot">Gravação dos nomes</div><div class="opcoes" id="op-grav"></div>
+      <div class="rot">Material</div><div class="opcoes" id="op-mat"></div>
+      <div class="cores" id="cores"></div>
+    </div>
+  </div></dialog>
+
+<dialog id="zoom"><button class="bt fechar" data-fechar>Fechar</button><div class="area"><img id="zimg" alt="Lâmina ampliada"></div></dialog>
+<div id="aviso" role="status"></div>
+
+<script>
+const WHATSAPP = "5534999676012";           // número do estúdio com DDI e DDD (só dígitos); vazio = a pessoa escolhe o contato
+const TOTAL = 24;
+const CHAVE = "album-larisse-matheus-v2";
+const PROPORCAO = 1200 / 1220; // largura/altura de uma página
+
+const $ = id => document.getElementById(id);
+const n2 = n => String(n).padStart(2, "0");
+const lamina = i => `l${n2(i)}.jpg`;
+let obs = [];
+try { obs = JSON.parse(localStorage.getItem(CHAVE)) || []; } catch (e) {}
+const gravar = () => { try { localStorage.setItem(CHAVE, JSON.stringify(obs)); } catch (e) {} };
+const aviso = t => { const a = $("aviso"); a.textContent = t; a.style.display = "block"; clearTimeout(aviso.t); aviso.t = setTimeout(() => a.style.display = "none", 3200); };
+
+// ---------- páginas: capa (metade direita da arte), 24 lâminas partidas ao meio, contracapa (metade esquerda) ----------
+const defs = [{ img: "", lado: "capa-dura", dura: true }];
+for (let i = 1; i <= TOTAL; i++) defs.push({ img: lamina(i), lado: "e" }, { img: lamina(i), lado: "d" });
+defs.push({ img: "", lado: "contra", dura: true });
+const paginas = defs.map(d => {
+  const el = document.createElement("div");
+  el.className = "pg " + d.lado;
+  el.appendChild(document.createElement("div")).className = "foto";
+  if (d.dura) el.dataset.density = "hard";
+  if (d.lado === "capa-dura") el.insertAdjacentHTML("beforeend", '<div class="sombra"></div><div class="gravacao">LARISSE E MATHEUS</div>');
+  el.dataset.img = d.img;
+  return el;
+});
+function carregar(centro) {
+  for (let i = Math.max(0, centro - 4); i <= Math.min(paginas.length - 1, centro + 6); i++) {
+    const el = paginas[i];
+    const foto = el.firstElementChild;
+    if (el.dataset.img && !foto.style.backgroundImage) foto.style.backgroundImage = `url("${el.dataset.img}")`;
+  }
+}
+
+const MODELOS = [["fl01", "Florença FL 01"], ["fl02", "Florença FL 02"], ["fl03", "Florença FL 03"]];
+const GRAVACOES = [["Dourada", "#a88b4f"], ["Prateada", "#d5d8dc"], ["Branca", "#ffffff"], ["Preta", "#1d1a17"]];
+const MATERIAIS = {
+  "Linho": [40, 43, 44, 45, 46, 47, 55],
+  "Suede": [34, 37, 38, 39, 50, 51, 52],
+  "Courino": [1,2,3,4,6,7,8,9,10,11,12,13,14,15,16,17,18,23,24,25,26,27,28,29,30,31,32,33,35,36,41,42,53,54,56,59],
+  "Glitter": [5, 19, 20, 21, 22, 48, 49, 57, 60, 61, 62]
+};
+const CHAVE_CAPA = CHAVE + "-capa";
+let capa = { modelo: 0, grav: 0, mat: "Linho", cor: 40 };
+let capaEscolhida = false;
+try { const c = JSON.parse(localStorage.getItem(CHAVE_CAPA)); if (c && MATERIAIS[c.mat]) { capa = c; capaEscolhida = true; } } catch (e) {}
+const amostra = n => `r${n2(n)}.jpg`;
+const textoCapa = () => `${MODELOS[capa.modelo][1]}, ${capa.mat} R${n2(capa.cor)}, gravação ${GRAVACOES[capa.grav][0].toLowerCase()}`;
+
+function aplicarCapa() {
+  const url = `url("${amostra(capa.cor)}")`;
+  paginas[0].firstElementChild.style.backgroundImage = url;
+  paginas[paginas.length - 1].firstElementChild.style.backgroundImage = url;
+  $("previa").style.backgroundImage = url;
+  [paginas[0], $("previa")].forEach(e => e.querySelector(".gravacao").style.color = GRAVACOES[capa.grav][1]);
+  $("modelo-foto").src = `${MODELOS[capa.modelo][0]}.jpg`;
+  $("resumo").textContent = textoCapa();
+  const mini = document.querySelector("#minis img");
+  if (mini) mini.src = amostra(capa.cor);
+}
+function escolher(mudanca) {
+  Object.assign(capa, mudanca); capaEscolhida = true;
+  try { localStorage.setItem(CHAVE_CAPA, JSON.stringify(capa)); } catch (e) {}
+  aplicarCapa(); opcoes();
+}
+function opcoes() {
+  const grupo = (id, itens, ativo, clique) => {
+    const c = $(id); c.innerHTML = "";
+    itens.forEach((rotulo, i) => {
+      const b = document.createElement("button");
+      b.textContent = rotulo; b.setAttribute("aria-pressed", ativo(rotulo, i)); b.onclick = () => clique(rotulo, i);
+      c.appendChild(b);
+    });
+  };
+  grupo("op-modelo", MODELOS.map(m => m[1]), (_, i) => i === capa.modelo, (_, i) => escolher({ modelo: i }));
+  grupo("op-grav", GRAVACOES.map(g => g[0]), (_, i) => i === capa.grav, (_, i) => escolher({ grav: i }));
+  grupo("op-mat", Object.keys(MATERIAIS), r => r === capa.mat, r => { abaMaterial = r; opcoes(); });
+  const aba = abaMaterial || capa.mat;
+  [...$("op-mat").children].forEach(b => b.setAttribute("aria-pressed", b.textContent === aba));
+  const c = $("cores"); c.innerHTML = "";
+  MATERIAIS[aba].forEach(n => {
+    const b = document.createElement("button"), i = new Image();
+    i.loading = "lazy"; i.src = amostra(n); i.alt = "";
+    b.append(i, "R" + n2(n)); b.setAttribute("aria-pressed", aba === capa.mat && n === capa.cor);
+    b.onclick = () => escolher({ mat: aba, cor: n });
+    c.appendChild(b);
+  });
+}
+let abaMaterial = "";
+function abrirCapas() {
+  abaMaterial = ""; opcoes(); irPara(0); $("capas").showModal();
+}
+
+let livro, retrato = false, atual = 0, virando = false;
+
+function medir() {
+  const p = $("palco"), W = p.clientWidth, H = p.clientHeight;
+  retrato = W < H * 1.15;
+  let h = H, w = h * PROPORCAO * (retrato ? 1 : 2);
+  if (w > W) { w = W; h = w / (PROPORCAO * (retrato ? 1 : 2)); }
+  return { w: Math.floor(w), h: Math.floor(h) };
+}
+
+function montar() {
+  const { w, h } = medir();
+  const pw = retrato ? w : Math.floor(w / 2);
+  const caixa = $("caixa");
+  caixa.style.width = w + "px"; caixa.style.height = h + "px";
+  if (livro) livro.destroy();
+  const raiz = document.createElement("div"); raiz.id = "livro";
+  $("livro")?.remove(); caixa.prepend(raiz);
+  paginas.forEach(e => raiz.appendChild(e));
+  carregar(atual);
+  livro = new St.PageFlip(raiz, {
+    width: pw, height: h, size: "fixed", showCover: true, usePortrait: retrato,
+    startPage: atual, flippingTime: 800, maxShadowOpacity: .4, mobileScrollSupport: false,
+    showPageCorners: true
+  });
+  livro.loadFromHTML(paginas);
+  livro.on("flip", e => { atual = e.data; carregar(atual); atualizar(); });
+  livro.on("changeState", e => { virando = e.data !== "read"; $("pinos").style.visibility = virando ? "hidden" : "visible"; });
+  atualizar();
+}
+
+// Onde estou: 0 = capa, 1..24 = lâmina, 25 = contracapa
+const vista = () => atual === 0 ? 0 : atual >= paginas.length - 1 ? TOTAL + 1 : Math.ceil(atual / 2);
+const nome = v => v === 0 ? "Capa" : v > TOTAL ? "Contracapa" : "Lâmina " + n2(v);
+const metade = () => (atual % 2 === 1 ? "e" : "d"); // página visível no modo retrato
+const irPara = v => { atual = v === 0 ? 0 : v > TOTAL ? paginas.length - 1 : v * 2 - 1; carregar(atual); livro.turnToPage(atual); atualizar(); };
+
+function atualizar() {
+  const v = vista();
+  const lado = retrato && v >= 1 && v <= TOTAL ? (metade() === "e" ? " · página esquerda" : " · página direita") : "";
+  $("rotulo").textContent = nome(v) + lado;
+  $("cont").textContent = v >= 1 && v <= TOTAL ? `Lâmina ${v} de ${TOTAL}` : nome(v);
+  $("ant").disabled = atual === 0;
+  $("prox").disabled = atual >= paginas.length - 1;
+  // capa e contracapa fechadas ficam centralizadas
+  const fechado = !retrato && (v === 0 || v > TOTAL);
+  $("caixa").style.transform = fechado ? `translateX(${v === 0 ? "-25%" : "25%"})` : "none";
+  desenharPinos();
+}
+
+// ---------- observações ----------
+// x, y são frações da lâmina aberta (capa/contracapa: fração da página)
+function areaVisivel() {
+  const v = vista(), capa = v === 0 || v > TOTAL;
+  if (capa) return { ini: retrato || v > TOTAL ? 0 : .5, larg: retrato ? 1 : .5, sx: 0, sl: 1 };
+  if (retrato) return { ini: 0, larg: 1, sx: metade() === "e" ? 0 : .5, sl: .5 };
+  return { ini: 0, larg: 1, sx: 0, sl: 1 };
+}
+function desenharPinos() {
+  const c = $("pinos"), v = vista(), a = areaVisivel();
+  c.innerHTML = "";
+  obs.forEach((o, i) => {
+    if (o.v !== v) return;
+    const rx = (o.x - a.sx) / a.sl;
+    if (rx < 0 || rx > 1) return;
+    const b = document.createElement("button");
+    b.className = "pino"; b.textContent = i + 1; b.title = o.t;
+    b.style.left = (a.ini + rx * a.larg) * 100 + "%"; b.style.top = o.y * 100 + "%";
+    b.onclick = ev => { ev.stopPropagation(); editar(i); };
+    c.appendChild(b);
+  });
+  $("qtd").textContent = obs.length;
+  $("b-enviar").textContent = obs.length ? "Solicitar alterações" : "Aprovar";
+}
+let pendente = null;
+function marcar(liga) {
+  $("pinos").classList.toggle("marcando", liga);
+  $("b-marcar").classList.toggle("ativo", liga);
+  $("b-marcar").textContent = liga ? "Toque na foto" : "+ Observar";
+}
+$("b-marcar").onclick = () => marcar(!$("pinos").classList.contains("marcando"));
+$("pinos").onclick = ev => {
+  if (!$("pinos").classList.contains("marcando")) return;
+  const r = $("pinos").getBoundingClientRect(), a = areaVisivel();
+  const rx = ((ev.clientX - r.left) / r.width - a.ini) / a.larg;
+  if (rx < 0 || rx > 1) return;
+  pendente = { i: -1, v: vista(), x: a.sx + rx * a.sl, y: (ev.clientY - r.top) / r.height };
+  marcar(false);
+  $("nova-tit").textContent = "Observação · " + nome(pendente.v);
+  $("texto").value = ""; $("nova").showModal(); $("texto").focus();
+};
+function editar(i) {
+  pendente = { i };
+  $("nova-tit").textContent = `Observação ${i + 1} · ${nome(obs[i].v)}`;
+  $("texto").value = obs[i].t; $("nova").showModal();
+}
+$("salvar").onclick = () => {
+  const t = $("texto").value.trim();
+  if (!t) { aviso("Escreva o que deseja mudar."); return; }
+  if (pendente.i >= 0) obs[pendente.i].t = t;
+  else obs.push({ v: pendente.v, x: pendente.x, y: pendente.y, t });
+  gravar(); $("nova").close(); desenharPinos();
+};
+$("b-lista").onclick = () => {
+  const c = $("itens"); c.innerHTML = "";
+  if (!obs.length) c.innerHTML = "<p>Nenhuma observação ainda. Toque em <b>+ Observar</b> e depois na foto.</p>";
+  obs.forEach((o, i) => {
+    const d = document.createElement("div"); d.className = "obs";
+    const p = document.createElement("p"), b = document.createElement("b"), x = document.createElement("button");
+    b.textContent = `${i + 1}. ${nome(o.v)} ›`; b.onclick = () => { $("lista").close(); irPara(o.v); };
+    p.append(b, document.createTextNode(o.t));
+    x.textContent = "Excluir"; x.onclick = () => { obs.splice(i, 1); gravar(); desenharPinos(); $("b-lista").onclick(); };
+    d.append(p, x); c.appendChild(d);
+  });
+  if (!$("lista").open) $("lista").showModal();
+};
+
+// ---------- aprovar / pedir alterações ----------
+const onde = o => o.v >= 1 && o.v <= TOTAL ? `${nome(o.v)}, lado ${o.x < .5 ? "esquerdo" : "direito"}, ${o.y < .34 ? "em cima" : o.y > .66 ? "embaixo" : "no meio"}` : nome(o.v);
+$("b-enviar").onclick = () => {
+  const tem = obs.length > 0;
+  $("envio-tit").textContent = tem ? "Solicitar alterações" : "Aprovar álbum";
+  $("envio-txt").textContent = tem ? "Confira o pedido abaixo e envie para o fotógrafo." : "Sem observações: a mensagem abaixo confirma que o álbum pode ser produzido como está. Confira a capa escolhida e a escrita dos nomes.";
+  $("mensagem").value = tem
+    ? "Álbum Larisse & Matheus (2ª versão): pedido de alterações\n\n" + obs.map((o, i) => `${i + 1}) ${onde(o)}: ${o.t}`).join("\n")
+    : "Álbum Larisse & Matheus (2ª versão): APROVADO. Pode produzir.";
+  $("mensagem").value += "\n\nCapa: " + (capaEscolhida ? textoCapa() : "ainda não escolhida");
+  $("envio").showModal();
+};
+$("zap").onclick = () => window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent($("mensagem").value)}`, "_blank", "noopener");
+$("copiar").onclick = async () => {
+  try { await navigator.clipboard.writeText($("mensagem").value); aviso("Mensagem copiada."); }
+  catch (e) { $("mensagem").select(); aviso("Selecione e copie o texto."); }
+};
+
+// ---------- zoom, miniaturas, navegação ----------
+function ampliar() {
+  const v = vista();
+  if (v < 1 || v > TOTAL) { abrirCapas(); return; }
+  $("zimg").src = lamina(v);
+  $("zoom").showModal();
+  const a = $("zoom").querySelector(".area");
+  $("zimg").decode().catch(() => {}).then(() => { a.scrollLeft = (a.scrollWidth - a.clientWidth) * (retrato && metade() === "d" ? .8 : retrato ? .2 : .5); a.scrollTop = (a.scrollHeight - a.clientHeight) / 2; });
+}
+$("b-zoom").onclick = ampliar;
+$("palco").addEventListener("dblclick", ampliar);
+$("zoom").querySelector(".area").onclick = () => $("zoom").close();
+for (let v = 0; v <= TOTAL; v++) {
+  const b = document.createElement("button"), i = new Image();
+  i.loading = "lazy"; i.src = v ? `t${n2(v)}.jpg` : amostra(capa.cor); i.alt = nome(v);
+  b.append(i, nome(v)); b.onclick = () => { $("grade").close(); irPara(v); };
+  $("minis").appendChild(b);
+}
+$("b-capa").onclick = abrirCapas;
+$("grade-btn").onclick = () => $("grade").showModal();
+$("b-ajuda").onclick = () => $("ajuda").showModal();
+$("b-tema").onclick = () => document.body.classList.toggle("escuro");
+$("b-tela").onclick = () => {
+  if (document.fullscreenElement) document.exitFullscreen();
+  else if (document.documentElement.requestFullscreen) document.documentElement.requestFullscreen();
+  else aviso("Este navegador não permite tela cheia.");
+};
+$("prox").onclick = () => livro.flipNext();
+$("ant").onclick = () => livro.flipPrev();
+document.querySelectorAll("[data-fechar]").forEach(b => b.onclick = () => b.closest("dialog").close());
+addEventListener("keydown", e => {
+  if (document.querySelector("dialog[open]")) return;
+  if (e.key === "ArrowRight") livro.flipNext();
+  if (e.key === "ArrowLeft") livro.flipPrev();
+  if (e.key === "Escape") marcar(false);
+});
+let tempo;
+addEventListener("resize", () => { clearTimeout(tempo); tempo = setTimeout(montar, 200); });
+
+aplicarCapa();
+if (window.St) montar();
+else $("rotulo").textContent = "Não foi possível carregar o álbum. Verifique a internet e recarregue a página.";
+</script>
+</body>
+</html>
